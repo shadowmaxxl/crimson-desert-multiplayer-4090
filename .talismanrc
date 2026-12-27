@@ -5,4 +5,6 @@ fileignoreconfig:
   checksum: 3afb6e3d8eadfb53a8ab6bd756c6ab3d07cecac9fc9a618e6df46950b25e2526
 - filename: LICENSE
   checksum: 00de5fa1aad2fcb968beb5d1bbf09931fc9d3f160f11b945b24f3203ea025917
+- filename: scripts/secret_scan.py
+  checksum: 95264fe8ddd09c1aa8e3eaa731f36febae40b9dc7d9c323b6f403996eb49aad4
 version: "1.0"
