@@ -1,0 +1,13 @@
+# local logs / captures (can be huge and may contain personal data)
+*.log
+*.bin
+cdmp_*.txt
+cdmp_packets_*
+cdmp_last_exit.txt
+cdmp_learnt.txt
+cdmp_loader.txt
+cdmp_prestart_fails.txt
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
