@@ -1,0 +1,8 @@
+fileignoreconfig:
+- filename: mod/winmm.dll
+  checksum: 478bd4c6543c8e038c807aac4871bf54fd5959055ab6ba83dd59d66b37f84caf
+- filename: mod/cdmp.asi
+  checksum: 3afb6e3d8eadfb53a8ab6bd756c6ab3d07cecac9fc9a618e6df46950b25e2526
+- filename: LICENSE
+  checksum: 00de5fa1aad2fcb968beb5d1bbf09931fc9d3f160f11b945b24f3203ea025917
+version: "1.0"
